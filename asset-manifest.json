@@ -1,18 +1,19 @@
 {
   "files": {
-    "main.css": "/SHOPPER_admin/static/css/main.d7907245.css",
-    "main.js": "/SHOPPER_admin/static/js/main.6f0d8e08.js",
+    "main.css": "/SHOPPER_admin/static/css/main.17eab3d6.css",
+    "main.js": "/SHOPPER_admin/static/js/main.33311e39.js",
     "static/media/nav-profile.svg": "/SHOPPER_admin/static/media/nav-profile.bb75be92fa81bc652ec112c45a005a8d.svg",
     "static/media/nav-logo.svg": "/SHOPPER_admin/static/media/nav-logo.e67741a138f97cdbd5a576d50cf4603e.svg",
+    "static/media/order_icon.png": "/SHOPPER_admin/static/media/order_icon.b44e772eb1b34108341c.png",
     "static/media/upload_area.svg": "/SHOPPER_admin/static/media/upload_area.d8fb9fd686a4af4794bdf3f1b815a66b.svg",
     "index.html": "/SHOPPER_admin/index.html",
     "static/media/Product_Cart.svg": "/SHOPPER_admin/static/media/Product_Cart.6f101867c999eff79045028d996ad9f1.svg",
     "static/media/Product_list_icon.svg": "/SHOPPER_admin/static/media/Product_list_icon.13f69e073cb2a92f9c09abb3c4ed37c9.svg",
-    "main.d7907245.css.map": "/SHOPPER_admin/static/css/main.d7907245.css.map",
-    "main.6f0d8e08.js.map": "/SHOPPER_admin/static/js/main.6f0d8e08.js.map"
+    "main.17eab3d6.css.map": "/SHOPPER_admin/static/css/main.17eab3d6.css.map",
+    "main.33311e39.js.map": "/SHOPPER_admin/static/js/main.33311e39.js.map"
   },
   "entrypoints": [
-    "static/css/main.d7907245.css",
-    "static/js/main.6f0d8e08.js"
+    "static/css/main.17eab3d6.css",
+    "static/js/main.33311e39.js"
   ]
 }
