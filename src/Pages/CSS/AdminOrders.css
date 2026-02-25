@@ -1,0 +1,153 @@
+/* ===============================
+   BASE
+================================ */
+.admin-orders {
+  padding: 24px;
+  /* background: #f9fafb; */
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.page-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 16px 0 20px;
+  color: #111827;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #2563eb;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+/* ===============================
+   ORDER CARD
+================================ */
+.order-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+}
+
+/* ===============================
+   HEADER
+================================ */
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* ===============================
+   ITEMS
+================================ */
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.item img {
+  width: 46px;
+  height: 46px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+.item span {
+  font-size: 14px;
+  color: #111827;
+}
+
+/* ===============================
+   STATUS BUTTONS
+================================ */
+.status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.status-btn {
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 20px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.status-btn:hover {
+  background: #f3f4f6;
+}
+
+.status-btn.active {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+/* ===================================================
+   📱 MOBILE
+=================================================== */
+@media (max-width: 600px) {
+  .admin-orders {
+    padding: 16px;
+  }
+
+  .page-title {
+    font-size: 18px;
+  }
+
+  .order-header {
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+  }
+
+  .item img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .status-btn {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+}
+
+/* ===================================================
+   📲 TABLET
+=================================================== */
+@media (min-width: 601px) and (max-width: 900px) {
+  .admin-orders {
+    padding: 20px;
+  }
+}
+
+/* ===================================================
+   🖥 DESKTOP
+=================================================== */
+@media (min-width: 901px) {
+  .order-card {
+    max-width: 900px;
+  }
+}

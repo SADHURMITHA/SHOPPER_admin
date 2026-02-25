@@ -11,6 +11,7 @@ const ListProduct = () => {
       .then((res) => res.json())
       .then((data) => setAllProducts(data))
   }
+  console.log(allproducts)
 
   useEffect(() => {
     fetchInfo();
@@ -40,7 +41,7 @@ const ListProduct = () => {
         {allproducts.map((e, index) => (
           <div key={index}>
             <div className="listproduct-format-main listproduct-format">
-              <img className="listproduct-product-icon" src={backend_url + e.image} alt="" />
+              <img className="listproduct-product-icon" src={e.image} alt="" />
               <p className="cartitems-product-title">{e.name}</p>
               <p>{currency}{e.old_price}</p>
               <p>{currency}{e.new_price}</p>
