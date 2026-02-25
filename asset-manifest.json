@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/SHOPPER_admin/static/css/main.17eab3d6.css",
-    "main.js": "/SHOPPER_admin/static/js/main.33311e39.js",
+    "main.js": "/SHOPPER_admin/static/js/main.b599c9fa.js",
     "static/media/nav-profile.svg": "/SHOPPER_admin/static/media/nav-profile.bb75be92fa81bc652ec112c45a005a8d.svg",
     "static/media/nav-logo.svg": "/SHOPPER_admin/static/media/nav-logo.e67741a138f97cdbd5a576d50cf4603e.svg",
     "static/media/order_icon.png": "/SHOPPER_admin/static/media/order_icon.b44e772eb1b34108341c.png",
@@ -10,10 +10,10 @@
     "static/media/Product_Cart.svg": "/SHOPPER_admin/static/media/Product_Cart.6f101867c999eff79045028d996ad9f1.svg",
     "static/media/Product_list_icon.svg": "/SHOPPER_admin/static/media/Product_list_icon.13f69e073cb2a92f9c09abb3c4ed37c9.svg",
     "main.17eab3d6.css.map": "/SHOPPER_admin/static/css/main.17eab3d6.css.map",
-    "main.33311e39.js.map": "/SHOPPER_admin/static/js/main.33311e39.js.map"
+    "main.b599c9fa.js.map": "/SHOPPER_admin/static/js/main.b599c9fa.js.map"
   },
   "entrypoints": [
     "static/css/main.17eab3d6.css",
-    "static/js/main.33311e39.js"
+    "static/js/main.b599c9fa.js"
   ]
 }
